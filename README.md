@@ -4,6 +4,8 @@ Recolored the KDE **Breeze Light** cursor theme so the pointer body became a
 high-visibility fluorescent yellow, while keeping the dark Breeze outline, the
 anti-aliasing and the accent colors intact.
 
+<img src="preview.png" alt="image showing what the modified cusor theme looks like" width="300">
+
 ## What was done
 
 Breeze ships the same cursor twice:
