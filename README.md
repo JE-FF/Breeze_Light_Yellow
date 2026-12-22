@@ -1,4 +1,4 @@
-# Breeze Light → fluorescent yellow cursor theme
+# Breeze Light Fluorescent Yellow Cursor Theme
 
 Recolored the KDE **Breeze Light** cursor theme so the pointer body became a
 high-visibility fluorescent yellow, while keeping the dark Breeze outline, the
