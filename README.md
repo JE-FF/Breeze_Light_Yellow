@@ -51,6 +51,6 @@ To go back: `plasma-apply-cursortheme Breeze` (or delete the folder).
 
 ## Acknowledgements
 
-Cursor artwork © the Breeze authors, KDE.
+This theme is a derivative of [KDE's Breeze theme](https://github.com/KDE/breeze).
 
 This theme's recoloring and packaging work was assisted by a local llm (Qwen4).
