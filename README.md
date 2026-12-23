@@ -1,11 +1,9 @@
-# Breeze Light Fluorescent Yellow Cursor Theme
-
-Recolored the KDE **Breeze Light** cursor theme so the pointer body became a
-high-visibility fluorescent yellow.
-
-<img style="align: center" src="social-preview.png" alt="logo for cursor theme." width=75%>
-<img src="contact-sheet.png" alt="image showing what the modified cusor theme looks like." width=50%>
-
+<p align="center">
+  <picture>
+    <img style="align: center" src="social-preview.png" alt="logo for cursor theme." width=75%>
+    <img src="contact-sheet.png" alt="image showing what the modified cusor theme looks like." width=50%>
+  </picture>
+</p>
 
 
 ## What was done
