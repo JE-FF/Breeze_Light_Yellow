@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <img style="align: center" src="social-preview.png" alt="logo for cursor theme." width=75%>
-    <img src="preview.png" alt="image showing each of the cursors in the theme" width=50%>
+    <img src="preview.png" alt="image showing each of the cursors in the theme" width=75%>
   </picture>
 </p>
 
